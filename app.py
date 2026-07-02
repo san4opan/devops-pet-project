@@ -26,7 +26,7 @@ async def startup():
 
 @app.get("/")
 async def root():
-    return {"message": "Hello DevOps! Проект san4o работает!"}
+    return {"message": "Привет, DevOps! Это обновленная версия от san4o!"}
 
 @app.get("/tasks")
 async def get_tasks():
